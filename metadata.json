@@ -1,0 +1,5 @@
+{
+  "name": "ArchiVision Studio",
+  "description": "A professional AI-powered architectural concept generator and design critique assistant using Gemini 2.5 Flash.",
+  "requestFramePermissions": []
+}
